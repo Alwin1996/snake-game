@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>经典贪吃蛇</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app" aria-label="经典贪吃蛇游戏">
+      <section class="game-shell">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Classic Arcade</p>
+            <h1>贪吃蛇</h1>
+          </div>
+          <div class="scoreboard" aria-label="游戏分数">
+            <div>
+              <span>分数</span>
+              <strong id="score">0</strong>
+            </div>
+            <div>
+              <span>最佳</span>
+              <strong id="best">0</strong>
+            </div>
+          </div>
+        </header>
+
+        <div class="board-wrap">
+          <canvas id="game" width="600" height="600" aria-label="贪吃蛇棋盘"></canvas>
+          <div class="overlay is-visible" id="overlay" role="status" aria-live="polite">
+            <h2 id="messageTitle">准备开始</h2>
+            <p id="messageText">按空格或点击开始。方向键 / WASD 控制移动。</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button class="primary" id="startButton" type="button">开始</button>
+          <button id="pauseButton" type="button">暂停</button>
+          <button id="resetButton" type="button">重开</button>
+          <p class="hint">空格暂停，回车重开</p>
+        </div>
+
+        <div class="dpad" aria-label="触屏方向控制">
+          <button class="up" type="button" data-direction="up" aria-label="向上">↑</button>
+          <button class="left" type="button" data-direction="left" aria-label="向左">←</button>
+          <button class="right" type="button" data-direction="right" aria-label="向右">→</button>
+          <button class="down" type="button" data-direction="down" aria-label="向下">↓</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
